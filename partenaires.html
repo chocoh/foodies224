@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurants et traiteurs partenaires | Foodies224</title>
+<meta name="description" content="Vous cuisinez à Conakry ? Proposez votre cuisine à Foodies224 pour préparer des repas d’entreprise.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Restaurants et traiteurs partenaires | Foodies224">
+<meta property="og:description" content="Vous cuisinez à Conakry ? Proposez votre cuisine à Foodies224 pour préparer des repas d’entreprise.">
+<meta property="og:image" content="https://chocoh.github.io/foodies224/photos/tchep.jpg">
+<meta name="theme-color" content="#1c070d">
+<link rel="icon" href="icone.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Instrument+Sans:wght@400..600&display=swap">
+<link rel="stylesheet" href="style.css?v=2">
+<meta name="robots" content="noindex">
+<script src="config.js"></script>
+<script>document.documentElement.classList.toggle("sans-contact", !window.FOODIES.numero);</script>
+</head>
+<body>
+<a class="passer" href="#contenu">Aller au contenu</a>
+<header class="haut">
+  <div class="large">
+    <nav class="liens" aria-label="Navigation principale"><a href="index.html">Pour les entreprises</a><a href="index.html#menu">Menu et prix</a></nav>
+    <a class="marque" href="index.html"><svg class="signe" viewBox="0 0 40 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="38" height="30" rx="7.5"/><path d="M15 31V10.3H39M15 20.6H39"/></svg><span>Foodies224</span></a>
+    <a class="bouton bouton-petit avec-contact" href="#cuisine">Présenter ma cuisine</a>
+    <details class="tiroir">
+      <summary>Menu</summary>
+      <nav aria-label="Navigation mobile"><a href="index.html">Pour les entreprises</a><a href="index.html#menu">Menu et prix</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="contenu">
+  <section class="accueil accueil-cuisine">
+    <img src="photos/chef-cuisine.jpg" width="1700" height="1414" alt="Chef qui coupe des légumes derrière une pile d’assiettes" fetchpriority="high">
+    <div class="large">
+      <h1>Vous cuisinez, nous trouvons les entreprises à nourrir</h1>
+      <p>Le service n’a pas encore commencé. Nous choisissons nos premières cuisines à Conakry, sans promettre de volume.</p>
+      <a class="bouton avec-contact" href="#cuisine">Présenter ma cuisine</a>
+    </div>
+  </section>
+
+  <section class="test sans-photo">
+    <div class="large">
+      <div class="titre"><h2>Comment se passe une commande</h2></div>
+      <dl class="cadre">
+        <div><dt>Prix</dt><dd>Vous nous donnez un prix par repas, barquette comprise</dd></div>
+        <div><dt>Commande</dt><dd>Une seule, avec le plat et le nombre de repas confirmés la veille</dd></div>
+        <div><dt>Client</dt><dd>La recherche, la livraison et la facture, c’est nous</dd></div>
+        <div><dt>Visite</dt><dd>Une fois avant de commencer, puis de temps en temps sans prévenir</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="cuisine" class="demande-fond">
+    <div class="large">
+      <div class="titre attente">
+        <h2>Ouverture au printemps 2027</h2>
+        <p>Les restaurants et traiteurs pourront bientôt présenter leur cuisine sur cette page.</p>
+      </div>
+      <div class="titre avec-contact">
+        <h2>Présenter votre cuisine</h2>
+        <p>Vos réponses deviennent un message WhatsApp, que vous relisez avant de l’envoyer. Joignez-y deux ou trois photos de vos plats et de votre cuisine.</p>
+      </div>
+      <div class="demande avec-contact">
+<form data-debut="Bonjour Foodies224, je souhaite devenir partenaire.">
+          <label>Votre nom ou celui du restaurant<input name="nom" data-nom="Nom" autocomplete="organization" required></label>
+          <label>Vous êtes
+            <select name="activite" data-nom="Activité"><option>Restaurant</option><option>Traiteur</option><option>Cuisinière ou cuisinier à domicile</option></select>
+          </label>
+          <label>Quartier<input name="quartier" data-nom="Quartier" placeholder="Kaloum, Ratoma, Matam…" required></label>
+          <div class="duo">
+            <label>Repas possibles par jour<input name="capacite" data-nom="Repas possibles par jour" type="number" inputmode="numeric" min="1" required></label>
+            <label>Prix par repas (GNF)<input name="prix" data-nom="Prix par repas" data-unite="GNF" type="number" inputmode="numeric" min="0" step="500"></label>
+          </div>
+          <p class="erreur" role="alert"></p>
+          <button class="bouton" type="submit">Écrire sur WhatsApp</button>
+          <p class="note">Ce site n’enregistre rien : tout se passe dans votre conversation WhatsApp.</p>
+        </form><aside class="etiquette" aria-label="Aperçu de votre message"><p class="etiquette-titre"><span>Foodies224</span><span>Partenaire</span></p><dl>
+            <div><dt>Nom</dt><dd data-sortie="nom"></dd></div>
+            <div><dt>Activité</dt><dd data-sortie="activite"></dd></div>
+            <div><dt>Quartier</dt><dd data-sortie="quartier"></dd></div>
+            <div><dt>Repas par jour</dt><dd data-sortie="capacite"></dd></div>
+            <div><dt>Prix par repas</dt><dd data-sortie="prix"></dd></div>
+          </dl></aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="large">
+    <a class="marque" href="index.html"><svg class="signe" viewBox="0 0 40 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="38" height="30" rx="7.5"/><path d="M15 31V10.3H39M15 20.6H39"/></svg><span>Foodies224</span></a>
+    <p>Repas d’entreprise à Conakry, Guinée</p>
+    <ul>
+      <li hidden><a data-whatsapp="Bonjour Foodies224, j’ai une question." hidden>Écrire sur WhatsApp</a></li>
+      <li hidden><a data-mail hidden></a></li>
+      <li><a href="index.html">Pour les entreprises</a></li>
+      <li><a href="partenaires.html">Pour les restaurants</a></li>
+      <li><a href="credits.html">Photos d’illustration, crédits</a></li>
+    </ul>
+  </div>
+</footer>
+<a class="bouton barre avec-contact" href="#cuisine">Présenter ma cuisine</a>
+<script src="site.js?v=2"></script>
+</body>
+</html>
