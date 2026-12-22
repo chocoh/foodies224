@@ -264,7 +264,7 @@ select { appearance: none; padding-right: 48px; background: #fff url("data:image
   .calcul { position: sticky; top: 96px; }
   .jours li { grid-template-columns: auto 1fr; column-gap: 24px; padding: 12px 0; }
   .jours label { min-height: 52px; grid-template-columns: 28px 6.5em; column-gap: 24px; }
-  .ligne { margin-left: 0; padding: 0; }
+  .ligne { margin-left: 0; padding: 8px 0; }
   .choisir { min-height: 52px; }
   .jour { font-size: 18px; }
   .prix { font-size: 20px; }
