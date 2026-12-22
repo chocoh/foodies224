@@ -17,7 +17,7 @@
 <meta name="theme-color" content="#1c070d">
 <link rel="icon" href="icone.svg?v=2" type="image/svg+xml">
 <link rel="preload" href="polices/tenor-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <script src="config.js"></script>
 <script>document.documentElement.classList.toggle("sans-contact", !window.FOODIES.numero);</script>
 </head>
@@ -40,63 +40,87 @@
     <div class="large">
       <div class="titre">
         <h1>Composez votre semaine de repas</h1>
-        <p>Un même plat par jour pour toute l’équipe. Viande halal, sans porc, piment à part. Cochez vos jours, changez les plats, et voyez le prix.</p>
+        <p>Deux plats au choix chaque jour. Viande halal, sans porc, piment à part. Cochez vos jours, changez les plats, et voyez le prix.</p>
       </div>
       <div class="compo">
         <ul class="jours">
           <li>
             <label><input type="checkbox" data-jour="Lundi" checked><span class="coche"></span><span class="jour">Lundi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Yassa poulet</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du lundi">
+            <div class="deux"><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Yassa poulet</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Premier plat du lundi">
                 <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz" selected>Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
                 <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">60 000 GNF</span>
+              </select></div><span class="prix">60 000 GNF</span></div><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Yassa poulet</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Deuxième plat du lundi">
+                <option value="">Un seul plat ce jour-là</option>
+                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000" selected>Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
+                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
+              </select></div><span class="prix">60 000 GNF</span></div></div>
           </li>
           <li>
             <label><input type="checkbox" data-jour="Mardi" checked><span class="coche"></span><span class="jour">Mardi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Lafidi</span> <small></small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du mardi">
+            <div class="deux"><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Lafidi</span> <small></small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Premier plat du mardi">
                 <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000" selected>Lafidi, 42 000 GNF</option></optgroup>
                 <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">42 000 GNF</span>
+              </select></div><span class="prix">42 000 GNF</span></div><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Lafidi</span> <small></small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Deuxième plat du mardi">
+                <option value="">Un seul plat ce jour-là</option>
+                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000" selected>Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
+                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
+              </select></div><span class="prix">42 000 GNF</span></div></div>
           </li>
           <li>
             <label><input type="checkbox" data-jour="Mercredi" checked><span class="coche"></span><span class="jour">Mercredi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Sauce arachide</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du mercredi">
+            <div class="deux"><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Sauce arachide</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Premier plat du mercredi">
                 <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz" selected>Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
                 <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">60 000 GNF</span>
+              </select></div><span class="prix">60 000 GNF</span></div><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Sauce arachide</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Deuxième plat du mercredi">
+                <option value="">Un seul plat ce jour-là</option>
+                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000" selected>Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
+                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
+              </select></div><span class="prix">60 000 GNF</span></div></div>
           </li>
           <li>
             <label><input type="checkbox" data-jour="Jeudi" checked><span class="coche"></span><span class="jour">Jeudi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Fonio</span> <small>et sa sauce</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du jeudi">
+            <div class="deux"><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Fonio</span> <small>et sa sauce</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Premier plat du jeudi">
                 <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce" selected>Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
                 <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">60 000 GNF</span>
+              </select></div><span class="prix">60 000 GNF</span></div><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Fonio</span> <small>et sa sauce</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Deuxième plat du jeudi">
+                <option value="">Un seul plat ce jour-là</option>
+                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz" selected>Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
+                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
+              </select></div><span class="prix">60 000 GNF</span></div></div>
           </li>
           <li>
             <label><input type="checkbox" data-jour="Vendredi" checked><span class="coche"></span><span class="jour">Vendredi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Tchep au poisson</span> <small></small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du vendredi">
+            <div class="deux"><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Tchep au poisson</span> <small></small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Premier plat du vendredi">
                 <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000" selected>Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
                 <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">60 000 GNF</span>
+              </select></div><span class="prix">60 000 GNF</span></div><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Tchep au poisson</span> <small></small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Deuxième plat du vendredi">
+                <option value="">Un seul plat ce jour-là</option>
+                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz" selected>Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
+                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
+              </select></div><span class="prix">60 000 GNF</span></div></div>
           </li>
           <li>
             <label><input type="checkbox" data-jour="Samedi"><span class="coche"></span><span class="jour">Samedi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Sauce feuilles</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du samedi">
+            <div class="deux"><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Sauce feuilles</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Premier plat du samedi">
                 <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz" selected>Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
                 <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">60 000 GNF</span>
+              </select></div><span class="prix">60 000 GNF</span></div><div class="ligne"><div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Sauce feuilles</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <select aria-label="Deuxième plat du samedi">
+                <option value="">Un seul plat ce jour-là</option>
+                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz" selected>Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
+                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
+              </select></div><span class="prix">60 000 GNF</span></div></div>
           </li>
         </ul>
         <div class="calcul">
@@ -119,6 +143,7 @@
             <p class="par-repas" data-c="unite"></p>
           </div>
           <a class="bouton avec-contact" href="#demande">Demander cette semaine</a>
+          <p class="note">Avec deux plats, nous comptons la moitié de l’équipe sur chacun. Vous donnez les quantités exactes la veille.</p>
           <p class="note">Prix indicatifs, barquette comprise. Livraison pour toute l’équipe : 150 000 GNF par jour de 10 à 20 repas, 100 000 GNF au-delà. Le prix définitif est dans votre proposition.</p>
         </div>
       </div>
@@ -192,6 +217,6 @@
   </div>
 </footer>
 <a class="bouton barre avec-contact" href="#demande">Demander un test</a>
-<script src="site.js?v=3"></script>
+<script src="site.js?v=4"></script>
 </body>
 </html>
