@@ -3,232 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Foodies224 : repas d’entreprise livrés à Conakry</title>
-<meta name="description" content="Des plats guinéens cuisinés par des restaurants de Conakry et livrés chauds à vos équipes, à partir de 10 repas par jour. Menu et prix en GNF.">
+<title>Repas d’entreprise à Conakry, livrés au travail | Foodies224</title>
+<meta name="description" content="Foodies224 livre le déjeuner des équipes à Conakry : plats guinéens cuisinés le jour même par des restaurants, dès 10 repas par jour. Menu et prix en GNF.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://chocoh.github.io/foodies224/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Foodies224 : repas d’entreprise livrés à Conakry">
-<meta property="og:description" content="Des plats guinéens cuisinés par des restaurants de Conakry et livrés chauds à vos équipes, à partir de 10 repas par jour. Menu et prix en GNF.">
-<meta property="og:image" content="https://chocoh.github.io/foodies224/photos/tchep.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Foodies224">
+<meta property="og:url" content="https://chocoh.github.io/foodies224/">
+<meta property="og:title" content="Repas d’entreprise à Conakry, livrés au travail | Foodies224">
+<meta property="og:description" content="Foodies224 livre le déjeuner des équipes à Conakry : plats guinéens cuisinés le jour même par des restaurants, dès 10 repas par jour. Menu et prix en GNF.">
+<meta property="og:image" content="https://chocoh.github.io/foodies224/photos/partage.jpg">
 <meta name="theme-color" content="#1c070d">
 <link rel="icon" href="icone.svg?v=2" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="style.css?v=2">
-<meta name="robots" content="noindex">
+<link rel="preload" href="polices/tenor-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
 <script src="config.js"></script>
 <script>document.documentElement.classList.toggle("sans-contact", !window.FOODIES.numero);</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Foodies224", "url": "https://chocoh.github.io/foodies224/", "logo": "https://chocoh.github.io/foodies224/icone.svg", "description": "Repas d’entreprise cuisinés par des restaurants et livrés à Conakry.", "areaServed": {"@type": "City", "name": "Conakry"}}</script>
 </head>
 <body>
 <a class="passer" href="#contenu">Aller au contenu</a>
 <header class="haut">
   <div class="large">
-    <nav class="liens" aria-label="Navigation principale"><a href="#menu">Menu et prix</a><a href="#test">Le test</a><a href="#regles">Nos règles</a><a href="partenaires.html">Partenaires</a></nav>
+    <nav class="liens" aria-label="Navigation principale"><a href="menu.html">Menu et prix</a><a href="semaine-de-test.html">Semaine de test</a><a href="hygiene.html">Hygiène</a></nav>
     <a class="marque" href="index.html"><svg class="signe" viewBox="0 0 40 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="38" height="30" rx="7.5"/><path d="M15 31V10.3H39M15 20.6H39"/></svg><span>Foodies224</span></a>
-    <a class="bouton bouton-petit avec-contact" href="#demande">Demander un test</a>
+    <div class="droite"><nav class="liens" aria-label="Autres pages"><a href="questions.html">Questions</a><a href="partenaires.html">Restaurants</a></nav><a class="bouton bouton-petit avec-contact" href="menu.html#demande">Demander un test</a></div>
     <details class="tiroir">
       <summary>Menu</summary>
-      <nav aria-label="Navigation mobile"><a href="#menu">Menu et prix</a><a href="#test">Le test</a><a href="#regles">Nos règles</a><a href="partenaires.html">Partenaires</a></nav>
+      <nav aria-label="Navigation mobile"><a href="index.html">Accueil</a><a href="menu.html">Menu et prix</a><a href="semaine-de-test.html">Semaine de test</a><a href="hygiene.html">Hygiène</a><a href="questions.html">Questions</a><a href="partenaires.html">Restaurants</a></nav>
     </details>
   </div>
 </header>
 
 <main id="contenu">
   <section class="accueil">
-    <img class="assiette" src="photos/tchep.jpg" srcset="photos/tchep-1000.jpg 1000w, photos/tchep.jpg 1700w" sizes="(min-width: 1000px) 70vw, 116vw" width="1700" height="1514" alt="Assiette de tchep au poisson avec riz rouge, carotte, gombo, aubergine et citron" fetchpriority="high">
+    <img class="assiette" src="photos/tchep-640.webp" srcset="photos/tchep-400.webp 400w, photos/tchep-640.webp 640w, photos/tchep-960.webp 960w, photos/tchep-1400.webp 1400w" sizes="(min-width: 1000px) 70vw, 84vw" width="1700" height="1514" alt="Assiette de tchep au poisson avec riz rouge, carotte, gombo, aubergine et citron" fetchpriority="high">
     <div class="large">
       <h1>Le déjeuner de vos équipes, cuisiné et livré à Conakry</h1>
       <p>Des plats guinéens préparés le jour même, à partir de 10 repas par jour.</p>
-      <a class="bouton" href="#menu">Composer ma semaine</a>
+      <a class="bouton" href="menu.html">Composer ma semaine</a>
     </div>
   </section>
 
-  <section id="menu">
+  <section>
     <div class="large">
       <div class="titre">
-        <h2>Composez votre semaine</h2>
-        <p>Un même plat par jour pour toute l’équipe. Viande halal, sans porc, piment à part. Cochez vos jours, changez les plats, et voyez le prix.</p>
+        <h2>Un seul interlocuteur, du menu à la facture</h2>
+        <p>Bureaux, chantiers, ONG, sécurité, transport : Foodies224 s’adresse aux entreprises de Conakry dont les équipes n’ont pas de cantine.</p>
       </div>
-      <div class="compo">
-        <ul class="jours">
-          <li>
-            <label><input type="checkbox" data-jour="Lundi" checked><span class="coche"></span><span class="jour">Lundi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Yassa poulet</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du lundi">
-                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz" selected>Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
-                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">60 000 GNF</span>
-          </li>
-          <li>
-            <label><input type="checkbox" data-jour="Mardi" checked><span class="coche"></span><span class="jour">Mardi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Lafidi</span> <small></small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du mardi">
-                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000" selected>Lafidi, 42 000 GNF</option></optgroup>
-                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">42 000 GNF</span>
-          </li>
-          <li>
-            <label><input type="checkbox" data-jour="Mercredi" checked><span class="coche"></span><span class="jour">Mercredi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Sauce arachide</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du mercredi">
-                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz" selected>Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
-                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">60 000 GNF</span>
-          </li>
-          <li>
-            <label><input type="checkbox" data-jour="Jeudi" checked><span class="coche"></span><span class="jour">Jeudi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Fonio</span> <small>et sa sauce</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du jeudi">
-                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce" selected>Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
-                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">60 000 GNF</span>
-          </li>
-          <li>
-            <label><input type="checkbox" data-jour="Vendredi" checked><span class="coche"></span><span class="jour">Vendredi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Tchep au poisson</span> <small></small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du vendredi">
-                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000" selected>Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz">Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
-                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">60 000 GNF</span>
-          </li>
-          <li>
-            <label><input type="checkbox" data-jour="Samedi"><span class="coche"></span><span class="jour">Samedi</span></label>
-            <div class="choisir"><span class="plat" aria-hidden="true"><span data-nom>Sauce feuilles</span> <small>avec riz</small></span><svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-              <select aria-label="Plat du samedi">
-                <optgroup label="Plats du jour"><option value="Yassa poulet" data-prix="60000" data-avec="avec riz">Yassa poulet, 60 000 GNF</option><option value="Tchep au poisson" data-prix="60000">Tchep au poisson, 60 000 GNF</option><option value="Attiéké au poisson" data-prix="72000">Attiéké au poisson, 72 000 GNF</option><option value="Sauce arachide" data-prix="60000" data-avec="avec riz">Sauce arachide, 60 000 GNF</option><option value="Sauce feuilles" data-prix="60000" data-avec="avec riz" selected>Sauce feuilles, 60 000 GNF</option><option value="Fonio" data-prix="60000" data-avec="et sa sauce">Fonio, 60 000 GNF</option><option value="Soupe de viande" data-prix="60000">Soupe de viande, 60 000 GNF</option><option value="Tô" data-prix="48000" data-avec="et sa sauce">Tô, 48 000 GNF</option><option value="Lafidi" data-prix="42000">Lafidi, 42 000 GNF</option></optgroup>
-                <optgroup label="Brochettes et grillades"><option value="Pilons de poulet grillés" data-prix="84000">Pilons de poulet grillés, 84 000 GNF</option><option value="Brochettes de poulet" data-prix="96000">Brochettes de poulet, 96 000 GNF</option><option value="Brochettes de viande" data-prix="120000">Brochettes de viande, 120 000 GNF</option><option value="Dorade grillée" data-prix="180000">Dorade grillée, 180 000 GNF</option></optgroup>
-              </select></div>
-            <span class="prix">60 000 GNF</span>
-          </li>
-        </ul>
-        <div class="calcul">
-          <div class="reglage">
-            <label for="personnes">Personnes par jour</label>
-            <div class="compteur">
-              <button type="button" data-pas="-5" aria-label="Retirer 5 personnes">−</button>
-              <input id="personnes" type="number" inputmode="numeric" min="10" max="500" value="25">
-              <button type="button" data-pas="5" aria-label="Ajouter 5 personnes">+</button>
-            </div>
-          </div>
-          <label class="jus"><img src="photos/jus.jpg" width="960" height="720" alt=""><span>Ajouter un jus<small>Bissap, gingembre ou ananas, 18 000 GNF</small></span><input type="checkbox" id="jus"><span class="coche"></span></label>
-          <dl>
-            <div><dt data-c="libelle">Repas</dt><dd data-c="repas"></dd></div>
-            <div data-c="ligne-jus" hidden><dt>Jus</dt><dd data-c="jus"></dd></div>
-            <div><dt>Livraison</dt><dd data-c="livraison"></dd></div>
-          </dl>
-          <div role="status">
-            <p class="somme"><span data-c="total"></span></p>
-            <p class="par-repas" data-c="unite"></p>
-          </div>
-          <a class="bouton avec-contact" href="#demande">Demander cette semaine</a>
-          <p class="note">Prix indicatifs, barquette comprise. Livraison pour toute l’équipe : 150 000 GNF par jour de 10 à 20 repas, 100 000 GNF au-delà. Le prix définitif est dans votre proposition.</p>
-        </div>
-      </div>
+      <ol class="regles">
+        <li><h3>Vous choisissez les plats</h3><p>Un même plat par jour pour toute l’équipe, parmi les 13 plats du <a href="menu.html">menu</a>.</p></li>
+        <li><h3>Un restaurant cuisine</h3><p>Une cuisine de Conakry, visitée avant de commencer selon nos <a href="hygiene.html">règles d’hygiène</a>.</p></li>
+        <li><h3>Nous livrons à heure fixe</h3><p>Une barquette fermée par personne, à l’adresse et à l’heure décidées avec vous.</p></li>
+        <li><h3>Vous recevez une facture</h3><p>Une seule par semaine, même si plusieurs restaurants cuisinent pour vous.</p></li>
+      </ol>
     </div>
   </section>
 
   <section class="galerie" aria-label="Photos de plats">
     <h2>Du riz, des sauces, du poisson et des grillades</h2>
-    <img src="photos/poulet-braise.jpg" width="1700" height="1134" loading="lazy" alt="Morceaux de poulet grillés au charbon de bois">
-    <img src="photos/attieke-poisson.jpg" width="1500" height="1470" loading="lazy" alt="Attiéké au poisson entier, alloco, tomate et oignon">
-    <img class="feuilles" src="photos/sauce-feuilles.jpg" width="1300" height="1074" loading="lazy" alt="Sauce de feuilles de manioc servie sur du riz blanc, avec un piment">
-    <img src="photos/jus-bouteilles.jpg" width="900" height="1040" loading="lazy" alt="Bouteilles de jus de bissap et de gingembre">
+    <img src="photos/poulet-braise-640.webp" srcset="photos/poulet-braise-400.webp 400w, photos/poulet-braise-640.webp 640w, photos/poulet-braise-960.webp 960w, photos/poulet-braise-1400.webp 1400w" sizes="(min-width: 1000px) 30vw, 80vw" width="1700" height="1134" alt="Morceaux de poulet grillés au charbon de bois" loading="lazy" decoding="async">
+    <img src="photos/attieke-poisson-640.webp" srcset="photos/attieke-poisson-400.webp 400w, photos/attieke-poisson-640.webp 640w, photos/attieke-poisson-960.webp 960w, photos/attieke-poisson-1400.webp 1400w" sizes="(min-width: 1000px) 30vw, 80vw" width="1500" height="1470" alt="Attiéké au poisson entier, alloco, tomate et oignon" loading="lazy" decoding="async">
+    <img class="feuilles" src="photos/sauce-feuilles-640.webp" srcset="photos/sauce-feuilles-400.webp 400w, photos/sauce-feuilles-640.webp 640w, photos/sauce-feuilles-960.webp 960w" sizes="(min-width: 1000px) 30vw, 45vw" width="1300" height="1074" alt="Sauce de feuilles de manioc servie sur du riz blanc, avec un piment" loading="lazy" decoding="async">
+    <img src="photos/jus-bouteilles-640.webp" srcset="photos/jus-bouteilles-400.webp 400w, photos/jus-bouteilles-640.webp 640w" sizes="(min-width: 1000px) 20vw, 45vw" width="900" height="1040" alt="Bouteilles de jus de bissap et de gingembre" loading="lazy" decoding="async">
   </section>
 
-  <section id="test" class="test">
+  <section class="test">
     <div class="large">
       <div>
-        <h2>Une semaine de test, puis vous décidez</h2>
+        <h2>De 42 000 à 180 000 GNF le repas</h2>
         <dl class="cadre">
-          <div><dt>Repas</dt><dd>20 à 30 par jour, à une seule adresse et à heure fixe</dd></div>
-          <div><dt>Contact</dt><dd>Foodies224 s’occupe du restaurant et du livreur</dd></div>
-          <div><dt>Facture</dt><dd>Une par semaine, réglée le vendredi d’avant</dd></div>
-          <div><dt>Ensuite</dt><dd>Un bilan ensemble, sans engagement</dd></div>
-          <div><dt>Début</dt><dd>Printemps 2027</dd></div>
+          <div><dt>Lafidi</dt><dd>42 000 GNF</dd></div>
+          <div><dt>Yassa</dt><dd>60 000 GNF, poulet et riz</dd></div>
+          <div><dt>Attiéké</dt><dd>72 000 GNF, avec du poisson</dd></div>
+          <div><dt>Brochettes</dt><dd>À partir de 96 000 GNF</dd></div>
+          <div><dt>Livraison</dt><dd>Un forfait par jour pour toute l’équipe</dd></div>
         </dl>
+        <a class="bouton" href="menu.html">Voir le menu et les prix</a>
       </div>
-      <img src="photos/tchep-crevettes.jpg" width="1300" height="1236" loading="lazy" alt="Assiette de tchep avec poisson, crevettes, légumes et citron vert">
+      <img src="photos/tchep-crevettes-640.webp" srcset="photos/tchep-crevettes-400.webp 400w, photos/tchep-crevettes-640.webp 640w, photos/tchep-crevettes-960.webp 960w" sizes="(min-width: 1000px) 50vw, 80vw" width="1300" height="1236" alt="Assiette de tchep avec poisson, crevettes, légumes et citron vert" loading="lazy" decoding="async">
     </div>
   </section>
 
-  <section id="regles">
+  <section class="demande-fond">
     <div class="large">
-      <h2>Quatre règles, de la cuisine à votre équipe</h2>
-      <ol class="regles">
-        <li><h3>Cuisine visitée</h3><p>Eau, propreté, conservation de la viande. Un deuxième restaurant est prévu en secours.</p></li>
-        <li><h3>Cuit le jour même</h3><p>Mis en barquette à chaud, avec l’heure de préparation écrite dessus.</p></li>
-        <li><h3>Livré chaud</h3><p>En caisse isotherme, directement de la cuisine à votre équipe.</p></li>
-        <li><h3>Jamais de plat de la veille</h3><p>Les restes ne sont jamais réchauffés pour le lendemain. Chaque repas est à manger dès la livraison, tant qu’il est chaud.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="demande" class="demande-fond">
-    <div class="large">
-      <div class="titre attente">
-        <h2>Ouverture au printemps 2027</h2>
-        <p>Nous choisissons nos premières entreprises et nos premiers restaurants à Conakry. Les demandes de semaine de test ouvriront sur cette page.</p>
-      </div>
-      <div class="titre avec-contact">
-        <h2>Demandez votre test</h2>
-        <p>Vos réponses deviennent un message WhatsApp, que vous relisez avant de l’envoyer. Vous recevez une proposition sous 48 h.</p>
-      </div>
-      <div class="demande avec-contact">
-        <form data-debut="Bonjour Foodies224, nous aimerions une semaine de test.">
-          <label>Votre entreprise<input name="entreprise" data-nom="Entreprise" autocomplete="organization" required></label>
-          <div class="duo">
-            <label>Repas par jour<input name="repas" data-nom="Repas par jour" type="number" inputmode="numeric" min="10" max="500" value="25" required></label>
-            <label>Heure du repas<input name="heure" data-nom="Heure" type="time" value="12:30" required></label>
-          </div>
-          <label>Lieu de livraison<input name="lieu" data-nom="Lieu" placeholder="Kaloum, Kipé, Matoto…" required></label>
-          <label>Allergies à signaler<input name="allergies" data-nom="Allergies" placeholder="Arachide, poisson… ou aucune"></label>
-          <input type="hidden" name="plats" data-nom="Plats choisis">
-          <input type="hidden" name="estimation" data-nom="Estimation du site">
-          <p class="erreur" role="alert"></p>
-          <button class="bouton" type="submit">Écrire sur WhatsApp</button>
-          <p class="note">Ce site n’enregistre rien : tout se passe dans votre conversation WhatsApp.</p>
-        </form>
-        <aside class="etiquette" aria-label="Aperçu de votre message">
-          <p class="etiquette-titre"><span>Foodies224</span><span>Semaine de test</span></p>
-          <dl>
-            <div><dt>Entreprise</dt><dd data-sortie="entreprise"></dd></div>
-            <div><dt>Repas par jour</dt><dd data-sortie="repas"></dd></div>
-            <div><dt>Heure</dt><dd data-sortie="heure"></dd></div>
-            <div><dt>Lieu</dt><dd data-sortie="lieu"></dd></div>
-            <div><dt>Allergies</dt><dd data-sortie="allergies"></dd></div>
-            <div><dt>Plats</dt><dd data-sortie="plats"></dd></div>
-            <div><dt>Estimation</dt><dd data-sortie="estimation"></dd></div>
-          </dl>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <section class="faq">
-    <div class="large">
-      <h2>Vos questions</h2>
-      <div class="questions">
-<details><summary>Est-ce que vous livrez déjà ?</summary><p>Pas encore. Nous préparons le service avec des entreprises et des restaurants de Conakry. Les premières semaines de test sont prévues au printemps 2027.</p></details>
-<details><summary>Quel est le minimum ?</summary><p>10 repas par jour, livrés à la même adresse.</p></details>
-<details><summary>Qui prépare les repas ?</summary><p>Des restaurants et traiteurs de Conakry, que nous visitons avant de travailler avec eux.</p></details>
-<details><summary>Et si une personne est allergique ?</summary><p>Signalez-le dans votre demande. Les plats contenant de l’arachide ou du poisson sont indiqués, mais une cuisine de restaurant ne peut pas garantir l’absence totale de traces.</p></details>
-<details><summary>Livrez-vous en dehors de Conakry ?</summary><p>Nous commençons par Conakry. <span class="avec-contact">Écrivez-nous quand même : cela nous aide à choisir la prochaine zone.</span></p></details>
+      <div class="titre">
+        <h2>Commencez par une semaine de test</h2>
+        <p>20 à 30 repas par jour, une seule adresse, sans engagement ensuite. Les premiers tests sont prévus au printemps 2027.</p>
+        <a class="bouton bouton-fonce" href="semaine-de-test.html">Comment se passe le test</a>
       </div>
     </div>
   </section>
 
   <section class="invite">
-    <img src="photos/mains-chef.jpg" width="1100" height="1000" loading="lazy" alt="Chef en tablier qui coupe des herbes sur une planche">
+    <img src="photos/mains-chef-640.webp" srcset="photos/mains-chef-400.webp 400w, photos/mains-chef-640.webp 640w, photos/mains-chef-960.webp 960w" sizes="(min-width: 1000px) 50vw, 80vw" width="1100" height="1000" alt="Chef en tablier qui coupe des herbes sur une planche" loading="lazy" decoding="async">
     <div>
-      <h2>Vous cuisinez à Conakry ?</h2>
+      <h2>Vous cuisinez à Conakry ?</h2>
       <p>Nous choisissons nos premiers restaurants et traiteurs partenaires.</p>
-      <a class="bouton avec-contact" href="partenaires.html">Présenter ma cuisine</a>
-      <a class="bouton attente" href="partenaires.html">Voir les conditions</a>
+      <a class="bouton" href="partenaires.html">Voir les conditions</a>
     </div>
   </section>
 </main>
@@ -240,13 +113,12 @@
     <ul>
       <li hidden><a data-whatsapp="Bonjour Foodies224, j’ai une question." hidden>Écrire sur WhatsApp</a></li>
       <li hidden><a data-mail hidden></a></li>
-      <li><a href="index.html">Pour les entreprises</a></li>
-      <li><a href="partenaires.html">Pour les restaurants</a></li>
-      <li><a href="credits.html">Photos d’illustration, crédits</a></li>
+      <li><a href="menu.html">Menu et prix</a></li><li><a href="semaine-de-test.html">Semaine de test</a></li><li><a href="hygiene.html">Hygiène</a></li><li><a href="questions.html">Questions</a></li><li><a href="partenaires.html">Restaurants</a></li>
+      <li><a href="credits.html">Crédits photos</a></li>
     </ul>
   </div>
 </footer>
-<a class="bouton barre avec-contact" href="#demande">Demander un test</a>
-<script src="site.js?v=2"></script>
+<a class="bouton barre avec-contact" href="menu.html#demande">Demander un test</a>
+<script src="site.js?v=3"></script>
 </body>
 </html>
