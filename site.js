@@ -24,14 +24,12 @@
     a.addEventListener("click", function () { a.closest("details").open = false; });
   });
 
-  // L'en-tête devient opaque et le bouton du bas apparaît une fois l'ouverture passée.
-  var haut = document.querySelector(".haut");
+  // Le bouton du bas apparaît une fois l'ouverture passée.
   var ouverture = document.querySelector(".accueil");
   var barre = document.querySelector(".barre");
   var demande = document.querySelector(".demande");
   function suivre() {
     var y = window.innerHeight;
-    if (ouverture) haut.classList.toggle("clair", window.scrollY < 40);
     var passe = !ouverture || ouverture.getBoundingClientRect().bottom < y * 0.6;
     var r = demande && demande.getBoundingClientRect();
     var surFormulaire = r && r.top < y && r.bottom > 0;
