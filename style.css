@@ -53,7 +53,7 @@ section:not(.accueil) h1 { font-size: clamp(34px, 4.2vw, 66px); color: var(--mar
 .liens a:not(.bouton):hover, .liens a[aria-current]:not(.bouton) { background-size: 100% 1px; }
 .tiroir a[aria-current]:not(.bouton) { color: var(--or); }
 .haut .bouton-ligne { background: transparent; color: #fff; }
-.haut .bouton-ligne:hover, .haut .bouton-ligne[aria-current] { background: #fff; border-color: #fff; color: var(--nuit); }
+.haut .bouton-ligne:hover, .haut .bouton[aria-current] { background: #fff; border-color: #fff; color: var(--nuit); }
 .traits, .traits::before, .traits::after { display: block; width: 26px; height: 2px; background: currentColor; transition: transform .2s var(--courbe), background-color .2s; }
 .traits { position: relative; }
 .traits::before, .traits::after { content: ""; position: absolute; left: 0; }
@@ -281,3 +281,4 @@ select { appearance: none; padding-right: 48px; background: #fff url("data:image
   .liens a:not(.bouton) { padding: 10px 0; white-space: nowrap; }
   .liens .bouton + .bouton { margin-left: -12px; }
 }
+.points a { text-decoration: underline; text-underline-offset: 3px; }
